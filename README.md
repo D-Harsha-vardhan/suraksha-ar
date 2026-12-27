@@ -2,6 +2,8 @@
 
 Suraksha AR is an immersive Augmented Reality (AR) application built for safety training in the mining sector. This project provides an interactive and highly engaging training platform aimed at improving safety protocols, awareness, and rapid response to emergencies in mining environments.
 
+
+> **Train for high-risk moments before they happen:** Practise mining emergency scenarios in an interactive AR environment and track assessment progress.
 ## 🚀 Features
 
 - **Interactive AR Modules:** Built with `Three.js` and `@react-three/xr`, trainees can interact with 3D simulations of real-world scenarios (e.g., Fire & Explosion response).
